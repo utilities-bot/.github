@@ -1,3 +1,5 @@
+<img src="./assets/banner.png" width="100%" alt="">
+
 ## Utilities
 
 An all-in-one Discord bot for tickets, transactions, embeds and more. Set it up from Discord or from the [dashboard](https://dashboard.utilities.best).
